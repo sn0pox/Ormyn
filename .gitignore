@@ -1,0 +1,27 @@
+# Build outputs (both versions)
+**/publish/
+**/bin/
+**/obj/
+
+# Local SDK paths (never commit user file locations)
+**/local.properties
+
+# Do not stage v2.0 (in development)
+Ormyn v2.0/
+
+# IDE
+**/.idea/
+**/.vs/
+*.suo
+*.user
+
+# OS
+Thumbs.db
+.DS_Store
+
+# NuGet
+**/dependencies/*.nupkg
+
+# Logs
+*.log
+!crash.log

@@ -1,0 +1,22 @@
+# Build outputs
+publish/
+bin/
+obj/
+
+# IDE
+.idea/
+.vs/
+*.suo
+*.user
+
+# OS
+Thumbs.db
+.DS_Store
+
+# NuGet
+*.nupkg
+dependencies/*.nupkg
+
+# Logs
+*.log
+!crash.log

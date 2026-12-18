@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows10.0.19041.0</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AssemblyName>Ormyn</AssemblyName>
+    <Version>1.0.0</Version>
+    <AssemblyTitle>Ormyn</AssemblyTitle>
+    <Product>Ormyn</Product>
+    <Description>Ormyn - a Dynamic Island for Windows</Description>
+    <RootNamespace>Ormyn</RootNamespace>
+    <InvariantGlobalization>false</InvariantGlobalization>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <ServerGarbageCollector>false</ServerGarbageCollector>
+    <ConcurrentGarbageCollection>false</ConcurrentGarbageCollection>
+    <TieredPGO>false</TieredPGO>
+  </PropertyGroup>
+
+  <!-- Custom icon lives in the repo's /theme folder. If that folder is missing the app still builds (default icon). -->
+  <PropertyGroup Condition="Exists('..\..\theme\ormyn.ico')">
+    <ApplicationIcon>..\..\theme\ormyn.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup Condition="Exists('..\..\theme\ormyn.ico')">
+    <EmbeddedResource Include="..\..\theme\ormyn.ico" LogicalName="ormyn.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="NAudio.Wasapi" Version="2.2.1" />
+    <PackageReference Include="System.Management" Version="8.0.0" />
+  </ItemGroup>
+
+</Project>
